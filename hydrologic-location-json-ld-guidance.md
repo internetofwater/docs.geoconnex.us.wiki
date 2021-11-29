@@ -1,0 +1,1 @@
+Let's figure out how to tell people how to communicate where on the stream network their organizational point locations are
