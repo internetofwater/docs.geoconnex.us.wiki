@@ -1,8 +1,10 @@
-```{
-	"@context": [
+```
+{
+  "@context": [
 		{
 			"schema": "http://schema.org/",
 			"skos": "https://www.w3.org/TR/skos-reference/",
+          "sosa": "http://www.w3.org/ns/sosa/",
 			"hyf": "https://www.opengis.net/def/schema/hy_features/hyf/",
 			"gsp": "http://www.opengeospatial.org/standards/geosparql/",
 			"name": "schema:name",
@@ -25,10 +27,10 @@
 	"description": "{{description}}",
 	"sameAs": "{{reference_uri}}",
         "schema:subjectOf": [
-                  {"schema:url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/{{GNIS id}}"},
-{"schema:url":{{any provenance url}},
- "schema:provider": {{source url}}}
-]
+           {"schema:url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/{{GNIS id}}"},
+          {"schema:url":"url of source individual POD if it exists",
+          "schema:provider": "URL of source if it exists"}
+],
 	"hyf:referencedPosition": [
 		{
 			"hyf:HY_IndirectPosition": {
@@ -49,7 +51,16 @@
 			}
 		}
 	],
-	"hyf:HY_HydroLocationType": [{{"hydrometricStation"}},{{"diversion"}},{{"etc"}}]
+  "sosa:isFeatureOfInterestOf": {
+"@id": "url of time series data call if exists",
+"@type": "sosa:ObservationCollection",
+    "schema:format": [
+"application/json or whatever format",
+"any other format"
+],
+    "schema:provider": "wade websir"
+},
+	"hyf:HY_HydroLocationType": ["hydrometricStation","diversion","etc"],
 	"geo": {
 		"@type": "schema:GeoCoordinates",
       "schema:latitude": "{{latitude}}",
