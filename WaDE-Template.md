@@ -1,4 +1,4 @@
-{
+```{
 	"@context": [
 		{
 			"schema": "http://schema.org/",
