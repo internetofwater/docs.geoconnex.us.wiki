@@ -60,6 +60,8 @@
 		],
 		"schema:provider": "{{wade website}}"
 	},
+        "schema:geoWithin": ["https://geoconnex.us/counties/{{county FIPS}}",
+                             "https://geoconnex.us/nhdplusv2/huc12/{{huc12}}", "https://geoconnex.us/ref/hu08/{{huc8}}"]
 	"hyf:HY_HydroLocationType": ["hydrometricStation", "diversion", "etc"],
 	"geo": {
 		"@type": "schema:GeoCoordinates",
