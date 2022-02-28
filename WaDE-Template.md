@@ -24,7 +24,7 @@
 	"name": "{{name string}}",
 	"description": "{{description string}}",
 	"sameAs": "{{reference_uri} if available}",
-	"schema:subjectOf": [{
+	"schema:about": [{
 			"schema:url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/{{GNIS id}}"
 		},
 		{
