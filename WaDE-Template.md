@@ -1,38 +1,38 @@
 ```
 {
-  "@context": [
-		{
-			"schema": "http://schema.org/",
-			"skos": "https://www.w3.org/TR/skos-reference/",
-          "sosa": "http://www.w3.org/ns/sosa/",
-			"hyf": "https://www.opengis.net/def/schema/hy_features/hyf/",
-			"gsp": "http://www.opengeospatial.org/standards/geosparql/",
-			"name": "schema:name",
-			"sameAs": "schema:sameAs",
-			"related": "skos:related",
-			"description": "schema:description",
-			"geo": "schema:geo",
-			"image": {
-				"@id": "schema:image",
-				"@type": "@id"
-			}
+	"@context": [{
+		"schema": "http://schema.org/",
+		"skos": "https://www.w3.org/TR/skos-reference/",
+		"sosa": "http://www.w3.org/ns/sosa/",
+		"hyf": "https://www.opengis.net/def/schema/hy_features/hyf/",
+		"gsp": "http://www.opengeospatial.org/standards/geosparql/",
+		"name": "schema:name",
+		"sameAs": "schema:sameAs",
+		"related": "skos:related",
+		"description": "schema:description",
+		"geo": "schema:geo",
+		"image": {
+			"@id": "schema:image",
+			"@type": "@id"
 		}
-	],
+	}],
 	"@id": "{{uri}}",
 	"@type": [
 		"https://www.opengis.net/def/schema/hy_features/hyf/HY_HydrometricFeature",
 		"https://www.opengis.net/def/schema/hy_features/hyf/HY_HydroLocation"
 	],
-    "name": "{{name}}",
+	"name": "{{name}}",
 	"description": "{{description}}",
 	"sameAs": "{{reference_uri}}",
-        "schema:subjectOf": [
-           {"schema:url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/{{GNIS id}}"},
-          {"schema:url":"url of source individual POD if it exists",
-          "schema:provider": "URL of source if it exists"}
-],
-	"hyf:referencedPosition": [
+	"schema:subjectOf": [{
+			"schema:url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/{{GNIS id}}"
+		},
 		{
+			"schema:url": "url of source individual POD if it exists",
+			"schema:provider": "URL of source if it exists"
+		}
+	],
+	"hyf:referencedPosition": [{
 			"hyf:HY_IndirectPosition": {
 				"hyf:distanceExpression": {
 					"hyf:HY_DistanceFromReferent": {
@@ -51,19 +51,19 @@
 			}
 		}
 	],
-  "sosa:isFeatureOfInterestOf": {
-"@id": "url of time series data call if exists",
-"@type": "sosa:ObservationCollection",
-    "schema:format": [
-"application/json or whatever format",
-"any other format"
-],
-    "schema:provider": "wade websir"
-},
-	"hyf:HY_HydroLocationType": ["hydrometricStation","diversion","etc"],
+	"sosa:isFeatureOfInterestOf": {
+		"@id": "url of time series data call if exists",
+		"@type": "sosa:ObservationCollection",
+		"schema:format": [
+			"application/json or whatever format",
+			"any other format"
+		],
+		"schema:provider": "wade websir"
+	},
+	"hyf:HY_HydroLocationType": ["hydrometricStation", "diversion", "etc"],
 	"geo": {
 		"@type": "schema:GeoCoordinates",
-      "schema:latitude": "{{latitude}}",
+		"schema:latitude": "{{latitude}}",
 		"schema:longitude": "{{longitude}}"
 	},
 	"gsp:hasGeometry": {
