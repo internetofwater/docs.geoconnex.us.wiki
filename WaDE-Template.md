@@ -16,20 +16,20 @@
 			"@type": "@id"
 		}
 	}],
-	"@id": "{{uri}}",
+	"@id": "{{geoconnex uri}}",
 	"@type": [
 		"https://www.opengis.net/def/schema/hy_features/hyf/HY_HydrometricFeature",
 		"https://www.opengis.net/def/schema/hy_features/hyf/HY_HydroLocation"
 	],
-	"name": "{{name}}",
-	"description": "{{description}}",
-	"sameAs": "{{reference_uri}}",
+	"name": "{{name string}}",
+	"description": "{{description string}}",
+	"sameAs": "{{reference_uri} if available}",
 	"schema:subjectOf": [{
 			"schema:url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/{{GNIS id}}"
 		},
 		{
-			"schema:url": "url of source individual POD if it exists",
-			"schema:provider": "URL of source if it exists"
+			"schema:url": "{{url of source individual POD if it exists}}",
+			"schema:provider": "{{URL of source if it exists}}"
 		}
 	],
 	"hyf:referencedPosition": [{
@@ -55,10 +55,10 @@
 		"@id": "url of time series data call if exists",
 		"@type": "sosa:ObservationCollection",
 		"schema:format": [
-			"application/json or whatever format",
-			"any other format"
+			"{{application/json or whatever format}}",
+			"{{any other format}}"
 		],
-		"schema:provider": "wade websir"
+		"schema:provider": "{{wade website}}"
 	},
 	"hyf:HY_HydroLocationType": ["hydrometricStation", "diversion", "etc"],
 	"geo": {
