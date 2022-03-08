@@ -47,7 +47,7 @@ THis could correspond to a template like this
 			}
 		}
 	],
-	"hyf:HY_HydroLocationType": "hydrometricStation",
+	"hyf:HY_HydroLocationType": ["hydrometricStation","dam","etc"]
 	"geo": {
 		"@type": "schema:GeoCoordinates",
       "schema:latitude": "{{latitude}}",
