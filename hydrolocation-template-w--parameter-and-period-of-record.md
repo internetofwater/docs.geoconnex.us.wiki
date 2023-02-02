@@ -1,5 +1,13 @@
 Some JSON-LD below, based on https://data.usbr.gov/location/351
 
+It has:
+
+* Basic descriptives like name, description, provider, identifier, general `@type` and HY_features type.
+* an `schema:about` link to a reference feature
+* `sosa:isFeatureOfInterestOf` relations to blank nodes for observation collections, which have `schema:url` links to API calls and various sosa/ssn markup describing observedproperty,  period of record, sensor, units.
+* HY_Features-based hydro addresses
+* geosparql and `schema:geo` coordinates.
+
 ```json
    "@context": [
       {
