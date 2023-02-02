@@ -1,6 +1,6 @@
 Some JSON-LD below
 
-```
+```json
    "@context": [
       {
          "schema": "https://schema.org/",
