@@ -1,5 +1,57 @@
 Some JSON-LD below, based on https://data.usbr.gov/location/351
 
+First, a basic spec that includes:
+
+* Basic descriptives like name, description, provider, identifier, general `@type` and HY_features type.
+* an `schema:about` link to a reference feature
+* geosparql and `schema:geo` coordinates.
+
+```json
+   "@context": [
+      {
+         "schema": "https://schema.org/",
+         "id": "@id",
+         "type": "@type",
+         "geosparql": "http://www.opengis.net/ont/geosparql#"
+      },
+      {
+         "sosa": "http://www.w3.org/ns/sosa/",
+         "ssn": "http://www.w3.org/ns/ssn/",
+         "data": "sosa:isFeatureOfInterestOf",
+         "provider": "schema:provider",
+         "hyf": "https://www.opengis.net/def/schema/hy_features/hyf/"
+      }
+   ],
+   "type": [
+      "schema:Place",
+      "sosa:FeatureOfInterest",
+      "hyf:HY_HydrometricFeature",
+      "hyf:HY_HydroLocation"
+   ],
+   "hyf:HY_HydroLocationType": "dam",
+   "id": "https://geoconnex.us/usbr/rise/locations/351",
+   "provider": "https://rise.usbr.gov",
+   "name": "Lake Granby and Dam",
+   "description": "Lake Granby and Dam",
+   "about": {
+      "@id": "https://geoconnex.us/ref/dams/1075196"
+   },
+"geosparql:hasGeometry": {
+      "@type": "http://www.opengis.net/ont/sf#Point",
+      "geosparql:asWKT": {
+         "@type": "http://www.opengis.net/ont/geosparql#wktLiteral",
+         "@value": "POINT Z (-105.8711 40.182 8290)"
+      }
+   },
+   "schema:geo": {
+      "@type": "schema:GeoCoordinates",
+      "schema:longitude": -105.8711,
+      "schema:latitude": 40.182,
+      "schema:elevation": "8290 ft"
+   }
+}
+```
+
 It has:
 
 * Basic descriptives like name, description, provider, identifier, general `@type` and HY_features type.
