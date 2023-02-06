@@ -30,10 +30,10 @@ First, a basic spec that includes:
    ],
    "hyf:HY_HydroLocationType": "dam",
    "id": "https://geoconnex.us/usbr/rise/locations/351",
-   "provider": "https://rise.usbr.gov",
-   "name": "Lake Granby and Dam",
-   "description": "Lake Granby and Dam",
-   "about": {
+   "schema:provider": "https://rise.usbr.gov",
+   "schema:name": "Lake Granby and Dam",
+   "schema:description": "Lake Granby and Dam",
+   "schema:about": {
       "@id": "https://geoconnex.us/ref/dams/1075196"
    },
 "geosparql:hasGeometry": {
@@ -84,10 +84,10 @@ It has:
    ],
    "hyf:HY_HydroLocationType": "dam",
    "id": "https://geoconnex.us/usbr/rise/locations/351",
-   "provider": "https://rise.usbr.gov",
-   "name": "Lake Granby and Dam",
-   "description": "Lake Granby and Dam",
-   "about": {
+   "schema:provider": "https://rise.usbr.gov",
+   "schema:name": "Lake Granby and Dam",
+   "schema:description": "Lake Granby and Dam",
+   "schema:about": {
       "@id": "https://geoconnex.us/ref/dams/1075196"
    },
    "data": [
