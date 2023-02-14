@@ -54,6 +54,7 @@ First, a basic spec that includes:
    }
 }
 ```
+
 ## More detailed spec
 It has:
 
