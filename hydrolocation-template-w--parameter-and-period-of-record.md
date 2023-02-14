@@ -1,5 +1,10 @@
 Some JSON-LD below, based on https://data.usbr.gov/location/351
 
+***
+
+
+
+## Basic spec
 First, a basic spec that includes:
 
 * Basic descriptives like name, description, provider, identifier, general `@type` and HY_features type.
@@ -12,9 +17,7 @@ First, a basic spec that includes:
          "schema": "https://schema.org/",
          "id": "@id",
          "type": "@type",
-         "geosparql": "http://www.opengis.net/ont/geosparql#"
-      },
-      {
+         "gsp": "http://www.opengis.net/ont/geosparql#",
          "sosa": "http://www.w3.org/ns/sosa/",
          "ssn": "http://www.w3.org/ns/ssn/",
          "data": "sosa:isFeatureOfInterestOf",
@@ -51,7 +54,7 @@ First, a basic spec that includes:
    }
 }
 ```
-
+## More detailed spec
 It has:
 
 * Basic descriptives like name, description, provider, identifier, general `@type` and HY_features type.
