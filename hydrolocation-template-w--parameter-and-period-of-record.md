@@ -39,9 +39,9 @@ First, a basic spec that includes:
    "schema:about": {
       "@id": "https://geoconnex.us/ref/dams/1075196"
    },
-"geosparql:hasGeometry": {
+"gsp:hasGeometry": {
       "@type": "http://www.opengis.net/ont/sf#Point",
-      "geosparql:asWKT": {
+      "gsp:asWKT": {
          "@type": "http://www.opengis.net/ont/geosparql#wktLiteral",
          "@value": "POINT Z (-105.8711 40.182 8290)"
       }
@@ -70,9 +70,7 @@ It has:
          "schema": "https://schema.org/",
          "id": "@id",
          "type": "@type",
-         "geosparql": "http://www.opengis.net/ont/geosparql#"
-      },
-      {
+         "gsp": "http://www.opengis.net/ont/geosparql#",
          "sosa": "http://www.w3.org/ns/sosa/",
          "ssn": "http://www.w3.org/ns/ssn/",
          "data": "sosa:isFeatureOfInterestOf",
@@ -108,7 +106,6 @@ It has:
          },
          "schema:url": "https://data.usbr.gov/catalog/2321/item/383",
          "phenomenonTime": "1953-10-01T14:00:00-05:00/2023-02-01T15:00:00-05:00",
-         "timeStep": "daily",
          "unitOfMeasurement": "http://qudt.org/vocab/unit/AC-FT"
       },
       {
@@ -124,7 +121,6 @@ It has:
          },
          "schema:url": "https://data.usbr.gov/catalog/2321/item/386",
          "phenomenonTime": "1985-10-01T15:00:00-05:00/2022-10-03T15:00:00-05:00",
-         "timeStep": "daily",
          "unitOfMeasurement": "https://qudt.org/vocab/unit/FT3-PER-SEC"
       }
    ],
