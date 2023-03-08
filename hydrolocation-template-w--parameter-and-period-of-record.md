@@ -64,6 +64,8 @@ It has:
 * HY_Features-based hydro addresses
 * geosparql and `schema:geo` coordinates.
 
+This example is based on https://waterdata.usgs.gov/monitoring-location/09021000 as well as the NOAA AHPS forecast page for the same site.
+
 ```json
    "@context": [
       {
