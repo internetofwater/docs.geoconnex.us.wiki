@@ -114,7 +114,7 @@ It has:
       },
       {
          "@type": "sosa:ObservationCollection",
-         "schema:name": "Willow Creek Below Willow Creek Reservoir ",
+         "schema:name": "Willow Creek Below Willow Creek Reservoir River Forecast",
          "sosa:observedProperty": {
             "@id": "http://vocabulary.odm2.org/variablename/streamflow/",
             "name": "Discharge"
