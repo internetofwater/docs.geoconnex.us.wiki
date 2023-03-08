@@ -4,7 +4,7 @@ Some JSON-LD below, based on https://data.usbr.gov/location/351
 
 
 
-## Basic spec
+## Basic spec (eg for USBR RISE)
 First, a basic spec that includes:
 
 * Basic descriptives like name, description, provider, identifier, general `@type` and HY_features type.
@@ -55,7 +55,7 @@ First, a basic spec that includes:
 }
 ```
 
-## More detailed spec
+## More detailed spec (eg for NWIS monitoring location pages)
 It has:
 
 * Basic descriptives like name, description, provider, identifier, general `@type` and HY_features type.
