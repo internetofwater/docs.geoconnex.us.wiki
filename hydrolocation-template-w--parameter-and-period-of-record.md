@@ -85,42 +85,46 @@ It has:
       "hyf:HY_HydroLocation"
    ],
    "hyf:HY_HydroLocationType": "dam",
-   "id": "https://geoconnex.us/usbr/rise/locations/351",
-   "schema:provider": "https://rise.usbr.gov",
-   "schema:name": "Lake Granby and Dam",
-   "schema:description": "Lake Granby and Dam",
+   "id": "https://geoconnex.us/usgs/monitoring-location/09021000",
+   "schema:provider": "https://waterdata.usgs.gov",
+   "schema:name": "Willow Creek Below Willow Creek Reservoir, CO",
+   "schema:description": "Willow Creek Below Willow Creek Reservoir, CO",
    "schema:about": {
-      "@id": "https://geoconnex.us/ref/dams/1075196"
+      "@id": "https://geoconnex.us/ref/gages/1019900"
    },
    "data": [
       {
          "@type": "sosa:ObservationCollection",
-         "schema:name": "Lake Granby and Dam Daily Lake/Reservoir Storage-af Time Series Data",
+         "schema:name": "Discharge at USGS-09021000",
          "sosa:observedProperty": {
-            "@id": "http://vocabulary.odm2.org/variablename/reservoirStorage/",
-            "name": "Lake/Reservoir Storage"
+            "@id": "http://vocabulary.odm2.org/variablename/streamflow/",
+            "name": "Discharge"
          },
          "sosa:madeBySensor": {
-            "@type": "reservoir storage tower",
-            "name": "Lake Granby and Dam"
+            "@type": "Streamgage",
+            "name": "USGS Streamgage"
          },
-         "schema:url": "https://data.usbr.gov/catalog/2321/item/383",
-         "phenomenonTime": "1953-10-01T14:00:00-05:00/2023-02-01T15:00:00-05:00",
-         "unitOfMeasurement": "http://qudt.org/vocab/unit/AC-FT"
+         "sosa:usedProcedure": {
+            "@id": "https://www.nemi.gov/methods/method_summary/5464",
+            "@type": "in-situ observation"
+         },
+         "schema:url": "https://waterdata.usgs.gov/monitoring-location/09021000/#parameterCode=00065",
+         "phenomenonTime": "2018-03-08T06:00:00-05:00/2023-03-08T12:00:00-05:00",
+         "unitOfMeasurement": "https://qudt.org/vocab/unit/FT3-PER-SEC"
       },
       {
          "@type": "sosa:ObservationCollection",
-         "schema:name": "Lake Granby and Dam Daily Lake/Reservoir Release - Total-cfs Time Series Dat",
+         "schema:name": "Willow Creek Below Willow Creek Reservoir ",
          "sosa:observedProperty": {
             "@id": "http://vocabulary.odm2.org/variablename/streamflow/",
-            "name": "Lake/Reservoir Outflow"
+            "name": "Discharge"
          },
-         "sosa:madeBySensor": {
-            "@type": "reservoir storage tower",
-            "name": "Lake Granby and Dam"
+        "sosa:usedProcedure": {
+            "@id": "https://doi.org/10.1175/BAMS-86-3-375",
+            "@type": "forecast"
          },
-         "schema:url": "https://data.usbr.gov/catalog/2321/item/386",
-         "phenomenonTime": "1985-10-01T15:00:00-05:00/2022-10-03T15:00:00-05:00",
+         "schema:url": "https://water.weather.gov/ahps2/hydrograph.php?gage=WCKC2&wfo=bou",
+         "phenomenonTime": "1985-10-01T15:00:00-05:00/2023-03-08T15:00:00-05:00",
          "unitOfMeasurement": "https://qudt.org/vocab/unit/FT3-PER-SEC"
       }
    ],
