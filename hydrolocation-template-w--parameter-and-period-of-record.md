@@ -22,7 +22,8 @@ First, a basic spec that includes:
          "ssn": "http://www.w3.org/ns/ssn/",
          "data": "sosa:isFeatureOfInterestOf",
          "provider": "schema:provider",
-         "hyf": "https://www.opengis.net/def/schema/hy_features/hyf/"
+         "hyf": "https://www.opengis.net/def/schema/hy_features/hyf/",
+         "ts_spacing": "https://odm2.github.io/ODM2/schemas/ODM2_Current/columns/ODM2Results_TimeSeriesResults_IntendedTimeSpacing"
       }
    ],
    "type": [
@@ -77,7 +78,8 @@ This example is based on https://waterdata.usgs.gov/monitoring-location/09021000
          "ssn": "http://www.w3.org/ns/ssn/",
          "data": "sosa:isFeatureOfInterestOf",
          "provider": "schema:provider",
-         "hyf": "https://www.opengis.net/def/schema/hy_features/hyf/"
+         "hyf": "https://www.opengis.net/def/schema/hy_features/hyf/",
+         "ts_spacing": "https://odm2.github.io/ODM2/schemas/ODM2_Current/columns/ODM2Results_TimeSeriesResults_IntendedTimeSpacing"
       }
    ],
    "type": [
@@ -112,7 +114,8 @@ This example is based on https://waterdata.usgs.gov/monitoring-location/09021000
          },
          "schema:url": "https://waterdata.usgs.gov/monitoring-location/09021000/#parameterCode=00065",
          "phenomenonTime": "2018-03-08T06:00:00-05:00/2023-03-08T12:00:00-05:00",
-         "unitOfMeasurement": "https://qudt.org/vocab/unit/FT3-PER-SEC"
+         "unitOfMeasurement": "https://qudt.org/vocab/unit/FT3-PER-SEC",
+         "ts_spacing": "PT15M"
       },
       {
          "@type": "sosa:ObservationCollection",
@@ -127,7 +130,8 @@ This example is based on https://waterdata.usgs.gov/monitoring-location/09021000
          },
          "schema:url": "https://water.weather.gov/ahps2/hydrograph.php?gage=WCKC2&wfo=bou",
          "phenomenonTime": "1985-10-01T15:00:00-05:00/2023-03-08T15:00:00-05:00",
-         "unitOfMeasurement": "https://qudt.org/vocab/unit/FT3-PER-SEC"
+         "unitOfMeasurement": "https://qudt.org/vocab/unit/FT3-PER-SEC",
+         "ts_spacing": "PT15M"
       }
    ],
    "hyf:referencedPosition": [
