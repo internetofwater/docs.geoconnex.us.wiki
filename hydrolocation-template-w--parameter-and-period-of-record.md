@@ -79,6 +79,9 @@ This example is based on https://waterdata.usgs.gov/monitoring-location/09021000
          "data": "sosa:isFeatureOfInterestOf",
          "provider": "schema:provider",
          "hyf": "https://www.opengis.net/def/schema/hy_features/hyf/",
+         "sitetype": "http://vocabulary.odm2.org/sitetype/",
+         "methodtype": "http://vocabulary.odm2.org/sitetype/",
+         "orgtype": "http://vocabulary.odm2.org/organizationtype/",
          "ts_spacing": "https://odm2.github.io/ODM2/schemas/ODM2_Current/columns/ODM2Results_TimeSeriesResults_IntendedTimeSpacing"
       }
    ],
@@ -90,7 +93,9 @@ This example is based on https://waterdata.usgs.gov/monitoring-location/09021000
    ],
    "hyf:HY_HydroLocationType": "dam",
    "id": "https://geoconnex.us/usgs/monitoring-location/09021000",
-   "schema:provider": "https://waterdata.usgs.gov",
+   "schema:provider": {
+         "@id": "https://waterdata.usgs.gov",
+         "orgtype": "governmentAgency"},               
    "schema:name": "Willow Creek Below Willow Creek Reservoir, CO",
    "schema:description": "Willow Creek Below Willow Creek Reservoir, CO",
    "schema:about": {
