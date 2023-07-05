@@ -97,6 +97,7 @@ This example is based on https://waterdata.usgs.gov/monitoring-location/09021000
    "id": "https://geoconnex.us/usgs/monitoring-location/09021000",
    "schema:provider": {
          "@id": "https://waterdata.usgs.gov",
+         "name": "U.S. Geological Survey",
          "orgtype": "governmentAgency"},               
    "schema:name": "Willow Creek Below Willow Creek Reservoir, CO",
    "schema:description": "Willow Creek Below Willow Creek Reservoir, CO",
@@ -135,6 +136,7 @@ This example is based on https://waterdata.usgs.gov/monitoring-location/09021000
          },
         "sosa:usedProcedure": {
             "@id": "https://doi.org/10.1175/BAMS-86-3-375",
+            "name": "Advanced Hydrologic Prediction Service",
             "@type": "methodtype:simulation"
          },
          "schema:url": "https://water.weather.gov/ahps2/hydrograph.php?gage=WCKC2&wfo=bou",
