@@ -80,7 +80,8 @@ This example is based on https://waterdata.usgs.gov/monitoring-location/09021000
          "provider": "schema:provider",
          "hyf": "https://www.opengis.net/def/schema/hy_features/hyf/",
          "sitetype": "http://vocabulary.odm2.org/sitetype/",
-         "methodtype": "http://vocabulary.odm2.org/sitetype/",
+         "methodtype": "http://vocabulary.odm2.org/methodtype/",
+         "equipmenttype: "http://vocabulary.odm2.org/equipmenttype/",
          "orgtype": "http://vocabulary.odm2.org/organizationtype/",
          "ts_spacing": "https://odm2.github.io/ODM2/schemas/ODM2_Current/columns/ODM2Results_TimeSeriesResults_IntendedTimeSpacing"
       }
@@ -89,7 +90,8 @@ This example is based on https://waterdata.usgs.gov/monitoring-location/09021000
       "schema:Place",
       "sosa:FeatureOfInterest",
       "hyf:HY_HydrometricFeature",
-      "hyf:HY_HydroLocation"
+      "hyf:HY_HydroLocation",
+      "sitetype:lakeReservoirImpoundment"
    ],
    "hyf:HY_HydroLocationType": "dam",
    "id": "https://geoconnex.us/usgs/monitoring-location/09021000",
@@ -110,12 +112,14 @@ This example is based on https://waterdata.usgs.gov/monitoring-location/09021000
             "name": "Discharge"
          },
          "sosa:madeBySensor": {
-            "@type": "Streamgage",
-            "name": "USGS Streamgage"
+            "@id": "https://example.com/streamgageSerialNumber"
+            "@type": "equipmenttype:sensor",
+            "name": "USGS Streamgage 09021000"
          },
          "sosa:usedProcedure": {
             "@id": "https://www.nemi.gov/methods/method_summary/5464",
-            "@type": "in-situ observation"
+            "@type": "methodtype:observation",
+            "name": "Recording water-level measurement devices"
          },
          "schema:url": "https://waterdata.usgs.gov/monitoring-location/09021000/#parameterCode=00065",
          "phenomenonTime": "2018-03-08T06:00:00-05:00/2023-03-08T12:00:00-05:00",
@@ -131,7 +135,7 @@ This example is based on https://waterdata.usgs.gov/monitoring-location/09021000
          },
         "sosa:usedProcedure": {
             "@id": "https://doi.org/10.1175/BAMS-86-3-375",
-            "@type": "forecast"
+            "@type": "methodtype:simulation"
          },
          "schema:url": "https://water.weather.gov/ahps2/hydrograph.php?gage=WCKC2&wfo=bou",
          "phenomenonTime": "1985-10-01T15:00:00-05:00/2023-03-08T15:00:00-05:00",
