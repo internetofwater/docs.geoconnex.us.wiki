@@ -115,7 +115,7 @@ This example is based on https://waterdata.usgs.gov/monitoring-location/09021000
          "schema:url": "https://waterdata.usgs.gov/monitoring-location/09021000/#parameterCode=00065",
          "phenomenonTime": "2018-03-08T06:00:00-05:00/2023-03-08T12:00:00-05:00",
          "unitOfMeasurement": "https://qudt.org/vocab/unit/FT3-PER-SEC",
-         "ts_spacing": "PT15M"
+         "ts_spacing": "15 min" [inter]
       },
       {
          "@type": "sosa:ObservationCollection",
@@ -131,7 +131,7 @@ This example is based on https://waterdata.usgs.gov/monitoring-location/09021000
          "schema:url": "https://water.weather.gov/ahps2/hydrograph.php?gage=WCKC2&wfo=bou",
          "phenomenonTime": "1985-10-01T15:00:00-05:00/2023-03-08T15:00:00-05:00",
          "unitOfMeasurement": "https://qudt.org/vocab/unit/FT3-PER-SEC",
-         "ts_spacing": "PT15M"
+         "ts_spacing": "15 min" {"discrete", "event", "intermittent", "<integer> <UCUM time unit c/s>"}
       }
    ],
    "hyf:referencedPosition": [
