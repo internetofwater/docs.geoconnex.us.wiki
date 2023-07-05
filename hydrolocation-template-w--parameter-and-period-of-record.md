@@ -81,7 +81,7 @@ This example is based on https://waterdata.usgs.gov/monitoring-location/09021000
          "hyf": "https://www.opengis.net/def/schema/hy_features/hyf/",
          "sitetype": "http://vocabulary.odm2.org/sitetype/",
          "methodtype": "http://vocabulary.odm2.org/methodtype/",
-         "equipmenttype: "http://vocabulary.odm2.org/equipmenttype/",
+         "equipmenttype": "http://vocabulary.odm2.org/equipmenttype/",
          "orgtype": "http://vocabulary.odm2.org/organizationtype/",
          "ts_spacing": "https://odm2.github.io/ODM2/schemas/ODM2_Current/columns/ODM2Results_TimeSeriesResults_IntendedTimeSpacing"
       }
